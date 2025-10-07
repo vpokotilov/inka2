@@ -12,6 +12,10 @@ front_field = Front
 back_field = Back
 cloze_type = Inka Cloze
 cloze_field = Text
+double_side_type = Inka Double Side
+side1_field = Side1
+side2_field = Side2
+common_field = Common
 
 [highlight]
 style = monokai
